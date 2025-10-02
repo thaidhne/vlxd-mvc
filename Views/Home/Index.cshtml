@@ -1,0 +1,293 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+ <!-- Hero placeholder (banner khu vực nội dung) -->
+  <section class="hero">
+    <div>
+      <h1>Giải pháp vật liệu xây dựng cho mọi công trình</h1>
+      <p>
+        Cung cấp xi măng, sắt thép, gạch ốp lát, sơn, ống nước và thiết bị điện — nguồn hàng chính hãng, báo giá nhanh, giao tận nơi.
+      </p>
+    </div>
+  </section>
+
+  <!-- Body: Construction materials catalog -->
+
+  <main>
+    <!-- Categories -->
+    <section class="container">
+      <div class="section-title">
+        <h2>Danh mục vật liệu xây dựng</h2>
+        <div class="section-sub">Chọn nhanh theo nhóm sản phẩm phổ biến</div>
+      </div>
+      <div class="cat-grid">
+        <a class="cat-card" href="#">
+          <div class="cat-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3 11h18M3 6h18M3 16h18" stroke="var(--blue-700)" stroke-width="2"/></svg>
+          </div>
+          <span>Gạch & Gạch ốp lát</span>
+          <small class="section-sub">Gạch men, granite, mosaic</small>
+        </a>
+        <a class="cat-card" href="#">
+          <div class="cat-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M6 19h12l-1-10H7l-1 10zM9 9V5h6v4" stroke="var(--blue-700)" stroke-width="2"/></svg>
+          </div>
+          <span>Xi măng & Vữa</span>
+          <small class="section-sub">Bao 50kg, bê tông khô</small>
+        </a>
+        <a class="cat-card" href="#">
+          <div class="cat-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M4 18V6l8-3 8 3v12l-8 3-8-3z" stroke="var(--blue-700)" stroke-width="2"/></svg>
+          </div>
+          <span>Sắt thép</span>
+          <small class="section-sub">Cây, cuộn, hình U/I/H</small>
+        </a>
+        <a class="cat-card" href="#">
+          <div class="cat-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M6 3h12v6H6zM10 9v12M14 9v12" stroke="var(--blue-700)" stroke-width="2"/></svg>
+          </div>
+          <span>Sơn & Chống thấm</span>
+          <small class="section-sub">Nội/ngoại thất, epoxy</small>
+        </a>
+        <a class="cat-card" href="#">
+          <div class="cat-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M4 12h16M8 4h8M6 20h12" stroke="var(--blue-700)" stroke-width="2"/></svg>
+          </div>
+          <span>Ống nước & Phụ kiện</span>
+          <small class="section-sub">PVC, PPR, HDPE</small>
+        </a>
+        <a class="cat-card" href="#">
+          <div class="cat-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M7 12h10M12 7v10M4 4h16v16H4z" stroke="var(--blue-700)" stroke-width="2"/></svg>
+          </div>
+          <span>Thiết bị điện</span>
+          <small class="section-sub">Dây cáp, CB, ổ cắm</small>
+        </a>
+      </div>
+
+      <div class="usp">
+        <div class="usp-item"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3 12l7 7L21 5" stroke="var(--blue-700)" stroke-width="2"/></svg>Miễn phí tư vấn kỹ thuật</div>
+        <div class="usp-item"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3 12h18M12 3v18" stroke="var(--blue-700)" stroke-width="2"/></svg>Giao nhanh trong ngày</div>
+        <div class="usp-item"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M4 12h16M7 20l5-16 5 16" stroke="var(--blue-700)" stroke-width="2"/></svg>Chiết khấu cho công trình</div>
+        <div class="usp-item"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 1l3 7h7l-5.5 4 2 7-6.5-4.5L5.5 19 7.5 12 2 8h7L12 1z" stroke="var(--blue-700)" stroke-width="2"/></svg>Bảo hành chính hãng</div>
+      </div>
+    </section>
+
+    <!-- Featured products -->
+    <section class="container">
+      <div class="section-title">
+        <h2>Sản phẩm nổi bật</h2>
+            <a  asp-controller="Products" asp-action="product" class="btn">Xem tất cả</a>
+      </div>
+      <div class="products">
+        <!-- product 1 -->
+        <article class="p-card">
+          <div class="p-thumb"><span class="badge">Hot</span></div>
+          <div class="p-info">
+            <div class="p-brand">Hòa Phát</div>
+            <div class="p-name">Thép cây D10 CB300-V – 11.7m</div>
+            <div class="p-meta"><span>Kho: 1200 cây</span><span>Miễn phí cắt lẻ</span></div>
+            <div class="price"><div class="price-strong">129.000đ/cây</div><div class="price-del">145.000đ</div></div>
+            <div class="p-actions">
+              <button class="btn">Báo giá nhanh</button>
+              <button class="btn-primary">Thêm giỏ</button>
+            </div>
+          </div>
+        </article>
+        <!-- product 2 -->
+        <article class="p-card">
+          <div class="p-thumb"></div>
+          <div class="p-info">
+            <div class="p-brand">Xi măng Hà Tiên</div>
+            <div class="p-name">Xi măng PCB40 – Bao 50kg</div>
+            <div class="p-meta"><span>Sản xuất mới</span><span>Giao tận công trình</span></div>
+            <div class="price"><div class="price-strong">92.500đ/bao</div></div>
+            <div class="p-actions">
+              <button class="btn">Báo giá nhanh</button>
+              <button class="btn-primary">Thêm giỏ</button>
+            </div>
+          </div>
+        </article>
+        <!-- product 3 -->
+        <article class="p-card">
+          <div class="p-thumb"></div>
+          <div class="p-info">
+            <div class="p-brand">Sơn Jotun</div>
+            <div class="p-name">Sơn ngoại thất Jotashield 5L</div>
+            <div class="p-meta"><span>Chống bám bẩn</span><span>Chống tia UV</span></div>
+            <div class="price"><div class="price-strong">650.000đ/thùng</div></div>
+            <div class="p-actions">
+              <button class="btn">Báo giá nhanh</button>
+              <button class="btn-primary">Thêm giỏ</button>
+            </div>
+          </div>
+        </article>
+        <!-- product 4 -->
+        <article class="p-card">
+          <div class="p-thumb"></div>
+          <div class="p-info">
+            <div class="p-brand">Bình Minh</div>
+            <div class="p-name">Ống PVC Ø90 – PN10</div>
+            <div class="p-meta"><span>Chiều dài 4m</span><span>Phụ kiện đầy đủ</span></div>
+            <div class="price"><div class="price-strong">89.000đ/cây</div></div>
+            <div class="p-actions">
+              <button class="btn">Báo giá nhanh</button>
+              <button class="btn-primary">Thêm giỏ</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Brand partners & CTA -->
+    <section class="container">
+      <div class="section-title">
+        <h2>Đối tác thương hiệu</h2>
+        <div class="section-sub">Nguồn hàng rõ ràng – xuất xứ minh bạch</div>
+      </div>
+      <div class="brands">
+        <div class="brand-box">Hòa Phát</div>
+        <div class="brand-box">Pomina</div>
+        <div class="brand-box">Hà Tiên</div>
+        <div class="brand-box">Jotun</div>
+        <div class="brand-box">Kova</div>
+        <div class="brand-box">Bình Minh</div>
+      </div>
+
+      <div class="cta">
+        <div class="row">
+          <div>
+            <h3 style="margin:0 0 6px">Nhận báo giá công trình trong 15 phút</h3>
+            <div class="section-sub">Gửi danh mục vật tư, chúng tôi sẽ tối ưu chi phí và lịch giao cho bạn.</div>
+          </div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap">
+            <button class="btn">Tải mẫu BOQ</button>
+            <button class="btn-primary">Gửi danh sách mua</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Map, warehouses, and gallery -->
+    <section class="container">
+      <div class="section-title">
+        <h2>Hệ thống kho & bản đồ</h2>
+        <div class="section-sub">Giao nhanh từ kho gần bạn nhất</div>
+      </div>
+      <div class="info-grid">
+        <!-- Map (Google Maps iframe placeholder) -->
+        <article class="map-card" aria-label="Bản đồ vị trí kho">
+          <header>Vị trí cửa hàng/kho chính</header>
+          <iframe class="map" loading="lazy" allowfullscreen
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3919.502130395148!2d106.700!3d10.773!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31752f3f2b3f!2sDistrict%201!5e0!3m2!1svi!2svi!4v1710000000000"></iframe>
+        </article>
+
+        <!-- Warehouse list -->
+        <aside class="warehouse-card">
+          <header>Thông tin kho</header>
+          <div class="warehouse-list">
+            <div class="wh-item">
+              <div class="wh-pin">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2a7 7 0 00-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 00-7-7zm0 9.5A2.5 2.5 0 119.5 9 2.5 2.5 0 0112 11.5z" stroke="var(--blue-700)" stroke-width="2"/></svg>
+              </div>
+              <div>
+                <strong>Kho Quận 7</strong>
+                <div class="wh-meta">Số 123 Nguyễn Văn Linh, P. Tân Phong, Q7</div>
+                <div class="wh-meta">Điện thoại: 08 1234 5678 • Giờ mở cửa: 7:30–17:30</div>
+              </div>
+            </div>
+            <div class="wh-item">
+              <div class="wh-pin">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2a7 7 0 00-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 00-7-7zm0 9.5A2.5 2.5 0 119.5 9 2.5 2.5 0 0112 11.5z" stroke="var(--blue-700)" stroke-width="2"/></svg>
+              </div>
+              <div>
+                <strong>Kho Thủ Đức</strong>
+                <div class="wh-meta">456 Phạm Văn Đồng, TP. Thủ Đức</div>
+                <div class="wh-meta">Điện thoại: 08 2222 3333 • Giờ mở cửa: 7:30–17:30</div>
+              </div>
+            </div>
+            <div class="wh-item">
+              <div class="wh-pin">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2a7 7 0 00-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 00-7-7zm0 9.5A2.5 2.5 0 119.5 9 2.5 2.5 0 0112 11.5z" stroke="var(--blue-700)" stroke-width="2"/></svg>
+              </div>
+              <div>
+                <strong>Kho Bình Tân</strong>
+                <div class="wh-meta">27 Tên Lửa, Bình Trị Đông B</div>
+                <div class="wh-meta">Điện thoại: 08 9999 8888 • Giờ mở cửa: 7:30–17:30</div>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <!-- Gallery -->
+      <div class="gallery">
+        <div class="section-title">
+          <h2>Hình ảnh kho & công trình</h2>
+          <div class="section-sub">Một vài hình ảnh thực tế</div>
+        </div>
+        <div class="gallery-grid">
+          <figure class="gallery-item"><img loading="lazy" alt="Kho thép" src="https://images.unsplash.com/photo-1581090126866-7e7d4a3aa6f5?q=80&w=1200&auto=format&fit=crop"/></figure>
+          <figure class="gallery-item"><img loading="lazy" alt="Xi măng xếp kho" src="https://images.unsplash.com/photo-1581093588401-16e2aa7f7c2a?q=80&w=1200&auto=format&fit=crop"/></figure>
+          <figure class="gallery-item"><img loading="lazy" alt="Ống PVC và phụ kiện" src="https://images.unsplash.com/photo-1607948896338-78d0a6aab0cf?q=80&w=1200&auto=format&fit=crop"/></figure>
+          <figure class="gallery-item"><img loading="lazy" alt="Thi công sơn" src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?q=80&w=1200&auto=format&fit=crop"/></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects -->
+    <section class="container">
+      <div class="section-title">
+        <h2>Các dự án nổi bật</h2>
+        <div class="section-sub">Một số công trình chúng tôi cung cấp vật tư</div>
+      </div>
+      <div class="projects">
+        <article class="proj-card">
+          <div class="proj-thumb">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?q=80&w=1200&auto=format&fit=crop" alt="Thi công sơn mặt tiền" />
+            <span class="proj-badge">Đang thi công</span>
+          </div>
+          <div class="proj-body">
+            <h3 class="proj-title">Nhà phố Quận 7 – Mặt tiền chống thấm</h3>
+            <div class="proj-meta"><span>Hạng mục: Sơn & Chống thấm</span><span>Quy mô: 3 tầng</span></div>
+            <div class="proj-tags">
+              <span class="tag">Jotun Jotashield</span>
+              <span class="tag">Bột trét</span>
+              <span class="tag">Sơn lót kháng kiềm</span>
+            </div>
+          </div>
+        </article>
+        <article class="proj-card">
+          <div class="proj-thumb">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1581093588401-16e2aa7f7c2a?q=80&w=1200&auto=format&fit=crop" alt="Kho xi măng" />
+            <span class="proj-badge" style="background:#0d47a1">Hoàn thành</span>
+          </div>
+          <div class="proj-body">
+            <h3 class="proj-title">Chung cư Bình Tân – Hầm & sàn</h3>
+            <div class="proj-meta"><span>Hạng mục: Xi măng & Vữa</span><span>Khối lượng: 1.200 tấn</span></div>
+            <div class="proj-tags">
+              <span class="tag">Hà Tiên PCB40</span>
+              <span class="tag">Phụ gia đông kết</span>
+            </div>
+          </div>
+        </article>
+        <article class="proj-card">
+          <div class="proj-thumb">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1541976590-713941681591?q=80&w=1200&auto=format&fit=crop" alt="Kết cấu thép" />
+            <span class="proj-badge">Đang thi công</span>
+          </div>
+          <div class="proj-body">
+            <h3 class="proj-title">Nhà máy Thủ Đức – Kết cấu thép</h3>
+            <div class="proj-meta"><span>Hạng mục: Sắt thép</span><span>Khối lượng: 450 tấn</span></div>
+            <div class="proj-tags">
+              <span class="tag">Thép Hòa Phát</span>
+              <span class="tag">Thép hình I, H</span>
+              <span class="tag">Bulông neo</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>

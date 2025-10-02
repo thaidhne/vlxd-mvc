@@ -1,0 +1,202 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="VLXD Plus cung cấp vật liệu xây dựng chính hãng: xi măng, sắt thép, gạch ốp lát, sơn, ống nước, thiết bị điện. Báo giá nhanh, giao hàng tận công trình." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://www.vlxdplus.vn/" />
+  <meta property="og:locale" content="vi_VN" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="VLXD Plus — Vật liệu xây dựng chính hãng, báo giá nhanh" />
+  <meta property="og:description" content="Xi măng, sắt thép, gạch ốp lát, sơn, ống nước, thiết bị điện. Giao nhanh từ kho gần bạn." />
+  <meta property="og:url" content="https://www.vlxdplus.vn/" />
+  <meta property="og:image" content="https://www.vlxdplus.vn/assets/og-cover.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="VLXD Plus — Vật liệu xây dựng chính hãng" />
+  <meta name="twitter:description" content="Báo giá nhanh, giao tận nơi." />
+  <meta name="twitter:image" content="https://www.vlxdplus.vn/assets/og-cover.jpg" />
+  <title>VLXD Plus — Vật liệu xây dựng chính hãng, báo giá nhanh, giao tận nơi</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    @await RenderSectionAsync("Styles", required: false)
+
+  <!-- Tách CSS -->
+  <link rel="stylesheet" href="~/css/index.css" asp-append-version="true" />
+    
+  <script type="application/ld+json">
+  {
+    @* "@context": "https://schema.org",
+    "@type": "HardwareStore", *@
+    "name": "VLXD Plus",
+    "url": "https://www.vlxdplus.vn/",
+    "telephone": "+84-8-1234-5678",
+    "address": {
+      @* "@type": "PostalAddress", *@
+      "streetAddress": "123 Nguyễn Văn Linh, P. Tân Phong",
+      "addressLocality": "Quận 7",
+      "addressRegion": "Hồ Chí Minh",
+      "addressCountry": "VN"
+    },
+    "openingHours": ["Mo-Sa 07:30-17:30"],
+    "sameAs": ["https://www.facebook.com/vlxdplus"]
+  }
+  </script>
+</head>
+<body>
+  <!-- Top bar -->
+  <div class="topbar">VẬT LIỆU XÂY DỰNG • Ưu đãi giao nhanh toàn quốc</div>
+
+  <!-- Header -->
+  <header class="header" role="banner">
+    <div class="header-inner">
+      <!-- Brand -->
+      <a class="brand" href="/" aria-label="Trang chủ">
+        <span class="brand-logo" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="12" cy="12" r="9" stroke="var(--blue-700)" stroke-width="2"/>
+            <circle cx="12" cy="12" r="4" stroke="var(--blue-700)" stroke-width="2"/>
+          </svg>
+        </span>
+        <div>
+          <div class="brand-title">VLXD Plus</div>
+          <div class="brand-sub">vật liệu xây dựng</div>
+        </div>
+      </a>
+
+      <!-- Search -->
+      <form class="search" role="search" action="/search" method="get" aria-label="Tìm kiếm vật liệu">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M21 21l-4.3-4.3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/>
+        </svg>
+        <input type="search" name="q" placeholder="Bạn cần tìm vật liệu gì..." aria-label="Ô tìm kiếm" />
+        <span class="kbd" aria-hidden="true"><span>⌘</span><span>K</span></span>
+      </form>
+
+      <!-- Actions -->
+      <div class="actions">
+        <a class="icon-btn" aria-label="Tài khoản" href="/tai-khoan">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="12" cy="8" r="3.2" stroke="currentColor" stroke-width="2"/>
+            <path d="M5 19a7 7 0 0114 0" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </a>
+                <a class="icon-btn" aria-label="Giỏ hàng" asp-controller="Carts" asp-action="Cart">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M4 5h2l2.4 10.5a1 1 0 00.98.8h7.24a1 1 0 00.98-.8L20 8H7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="10" cy="20" r="1.4" fill="currentColor"/>
+            <circle cx="17" cy="20" r="1.4" fill="currentColor"/>
+          </svg>
+        </a>
+        <a class="primary-btn" href="/bao-gia" aria-label="Yêu cầu báo giá">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M3 12h18M12 3v18" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          Yêu cầu báo giá
+        </a>
+      </div>
+    </div>
+
+    <!-- Nav -->
+    <nav class="nav" role="navigation" aria-label="Danh mục">
+      <div class="nav-inner">
+        <a class="menu only-mobile" href="#" id="mobileToggle">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          Danh mục
+        </a>
+       @*  <a class="menu hidden-mobile" href="#">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          Menu
+        </a> *@
+
+        <div class="has-sub">
+          <a href="/danh-muc">Danh mục vật liệu
+            <svg class="chev" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <div class="submenu" role="menu" aria-label="Danh mục vật liệu">
+            <a href="/xi-mang" role="menuitem">Xi măng & Vữa</a>
+            <a href="/sat-thep" role="menuitem">Sắt thép</a>
+            <a href="/gach-op-lat" role="menuitem">Gạch & Ốp lát</a>
+            <a href="/son" role="menuitem">Sơn & Chống thấm</a>
+            <a href="/ong-nuoc" role="menuitem">Ống nước & Phụ kiện</a>
+            <a href="/thiet-bi-dien" role="menuitem">Thiết bị điện</a>
+          </div>
+        </div>
+
+        <a href="/xi-mang">Xi măng</a>
+        <a href="/sat-thep">Sắt thép</a>
+        <a href="/gach-op-lat">Gạch ốp lát</a>
+        <a href="/son">Sơn</a>
+        <a href="/ong-nuoc">Ống nước</a>
+        <a href="/thiet-bi-dien">Thiết bị điện</a>
+        <a href="/dung-cu">Dụng cụ</a>
+        
+      </div>
+    </nav>
+  </header>
+
+    <div class="container">
+        <main role="main" class="pb-3">
+            @RenderBody()
+        </main>
+    </div>
+
+     <footer class="site-footer" role="contentinfo">
+    <div class="footer-top">
+      <div class="footer-col">
+        <h4>VLXD Plus</h4>
+        <p class="section-sub">Giải pháp vật liệu xây dựng cho mọi công trình. Báo giá nhanh – Giao hàng đúng hẹn – Hàng chính hãng.</p>
+        <div class="section-sub">MST: 0123456789</div>
+      </div>
+      <div class="footer-col">
+        <h4>Liên hệ</h4>
+        <ul>
+          <li>Hotline: 08 1234 5678</li>
+          <li>Email: contact@vlxdplus.vn</li>
+          <li>Kho chính: Q7, TP.HCM</li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Hỗ trợ</h4>
+        <ul>
+          <li><a href="#">Chính sách giao hàng</a></li>
+          <li><a href="#">Đổi trả & bảo hành</a></li>
+          <li><a href="#">Hướng dẫn thanh toán</a></li>
+          <li><a href="#">Câu hỏi thường gặp</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Đăng ký nhận tin</h4>
+        <form class="newsletter" onsubmit="event.preventDefault(); alert('Cảm ơn bạn đã đăng ký!');">
+          <input type="email" placeholder="Nhập email của bạn" required />
+          <button class="btn-primary" type="submit">Đăng ký</button>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="inner">
+        <div>© 2025 VLXD Plus. All rights reserved.</div>
+        <div class="footer-links">
+          <a href="#">Điều khoản</a>
+          <a href="#">Bảo mật</a>
+          <a href="#">Liên hệ</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <footer class="endnote">
+    © 2025 VLXD Plus. Thiết kế tông trắng & xanh dương.
+  </footer>
+
+  <!-- Tách JS -->
+    @await RenderSectionAsync("Scripts", required: false)
+  <script defer src="./app.js"></script>
+</body>
+</html>

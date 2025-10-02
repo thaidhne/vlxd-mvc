@@ -1,0 +1,218 @@
+﻿@section Styles {
+    <link rel="stylesheet" href="~/css/cart.css" asp-append-version="true" />
+}
+
+<main class="container">
+    <div class="section-title">
+        <h2>Giỏ hàng</h2>
+        <div class="section-sub">Danh sách sản phẩm & thông tin người mua</div>
+    </div>
+
+    <!-- Empty -->
+    <section id="empty" class="empty" aria-hidden="true">
+        <div class="empty-box card">
+            <div class="empty-icon">🧺</div>
+            <h3>Giỏ hàng trống</h3>
+            <p class="section-sub">Chưa có sản phẩm nào. Hãy tiếp tục mua sắm nhé!</p>
+            <a class="primary-btn" href="/index.html">Tiếp tục mua hàng</a>
+        </div>
+    </section>
+
+    <!-- LIST SẢN PHẨM DẠNG BẢNG -->
+    <section id="cart" class="card">
+        <table class="cart-table" aria-label="Danh sách sản phẩm">
+            <thead class="cart-head">
+                <tr>
+                    <th style="width:55%">Sản phẩm</th>
+                    <th style="width:15%">Đơn giá</th>
+                    <th style="width:15%">Số lượng</th>
+                    <th style="width:15%">Tạm tính</th>
+                </tr>
+            </thead>
+            <tbody id="cartBody">
+                <tr class="cart-row" data-id="sp-1" data-price="129000">
+                    <td>
+                        <div class="prod">
+                            <img class="thumb" src="https://images.unsplash.com/photo-1541976590-713941681591?q=80&w=600&auto=format&fit=crop" alt="Thép cây D10 CB300-V – 11.7m">
+                            <div>
+                                <div class="title">Thép cây D10 CB300-V – 11.7m</div>
+                                <div class="meta">Hòa Phát • Miễn phí cắt lẻ</div>
+                                <button class="rm" type="button">Xóa</button>
+                            </div>
+                        </div>
+                    </td>
+                    <td class="stack"><span class="label">Đơn giá</span><span class="price price-text"></span></td>
+                    <td class="stack">
+                        <span class="label">Số lượng</span>
+                        <div class="qty">
+                            <button class="qty-btn" data-action="dec" aria-label="Giảm">−</button>
+                            <input class="qty-input" type="number" inputmode="numeric" min="1" value="10" aria-label="Số lượng" />
+                            <button class="qty-btn" data-action="inc" aria-label="Tăng">+</button>
+                        </div>
+                    </td>
+                    <td class="stack"><span class="label">Tạm tính</span><span class="price subtotal-text"></span></td>
+                </tr>
+
+                <tr class="cart-row" data-id="sp-2" data-price="92500">
+                    <td>
+                        <div class="prod">
+                            <img class="thumb" src="https://images.unsplash.com/photo-1581093588401-16e2aa7f7c2a?q=80&w=600&auto=format&fit=crop" alt="Xi măng PCB40 – Bao 50kg">
+                            <div>
+                                <div class="title">Xi măng PCB40 – Bao 50kg</div>
+                                <div class="meta">Hà Tiên • Giao tận công trình</div>
+                                <button class="rm" type="button">Xóa</button>
+                            </div>
+                        </div>
+                    </td>
+                    <td class="stack"><span class="label">Đơn giá</span><span class="price price-text"></span></td>
+                    <td class="stack">
+                        <span class="label">Số lượng</span>
+                        <div class="qty">
+                            <button class="qty-btn" data-action="dec" aria-label="Giảm">−</button>
+                            <input class="qty-input" type="number" inputmode="numeric" min="1" value="50" aria-label="Số lượng" />
+                            <button class="qty-btn" data-action="inc" aria-label="Tăng">+</button>
+                        </div>
+                    </td>
+                    <td class="stack"><span class="label">Tạm tính</span><span class="price subtotal-text"></span></td>
+                </tr>
+
+                <tr class="cart-row" data-id="sp-3" data-price="89000">
+                    <td>
+                        <div class="prod">
+                            <img class="thumb" src="https://images.unsplash.com/photo-1607948896338-78d0a6aab0cf?q=80&w=600&auto=format&fit=crop" alt="Ống PVC Ø90 – PN10 (4m)">
+                            <div>
+                                <div class="title">Ống PVC Ø90 – PN10 (4m)</div>
+                                <div class="meta">Bình Minh • Phụ kiện đầy đủ</div>
+                                <button class="rm" type="button">Xóa</button>
+                            </div>
+                        </div>
+                    </td>
+                    <td class="stack"><span class="label">Đơn giá</span><span class="price price-text"></span></td>
+                    <td class="stack">
+                        <span class="label">Số lượng</span>
+                        <div class="qty">
+                            <button class="qty-btn" data-action="dec" aria-label="Giảm">−</button>
+                            <input class="qty-input" type="number" inputmode="numeric" min="1" value="20" aria-label="Số lượng" />
+                            <button class="qty-btn" data-action="inc" aria-label="Tăng">+</button>
+                        </div>
+                    </td>
+                    <td class="stack"><span class="label">Tạm tính</span><span class="price subtotal-text"></span></td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <!-- THÔNG TIN NGƯỜI MUA -->
+    <section class="buyer card">
+        <div class="inner">
+            <h3>Thông tin người mua</h3>
+            <form id="buyerForm" novalidate>
+                <div class="form-grid">
+                    <div class="form-row">
+                        <label for="fullName">Họ và tên *</label>
+                        <input id="fullName" class="input" placeholder="VD: Nguyễn Văn A" required />
+                        <div class="error hidden" data-err="fullName">Vui lòng nhập họ tên.</div>
+                    </div>
+                    <div class="form-row">
+                        <label for="phone">Điện thoại *</label>
+                        <input id="phone" class="input" inputmode="tel" placeholder="VD: 0912345678" required />
+                        <div class="error hidden" data-err="phone">Số điện thoại không hợp lệ.</div>
+                    </div>
+                    <div class="form-row">
+                        <label for="email">Email</label>
+                        <input id="email" class="input" type="email" placeholder="(không bắt buộc)" />
+                        <div class="error hidden" data-err="email">Email không hợp lệ.</div>
+                    </div>
+                    <div class="form-row">
+                        <label for="city">Tỉnh/Thành phố *</label>
+                        <input id="city" class="input" placeholder="VD: TP. Hồ Chí Minh" required />
+                        <div class="error hidden" data-err="city">Vui lòng nhập tỉnh/thành.</div>
+                    </div>
+                    <div class="form-row full">
+                        <label for="address">Địa chỉ giao hàng *</label>
+                        <input id="address" class="input" placeholder="Số nhà, đường, phường/xã, quận/huyện" required />
+                        <div class="error hidden" data-err="address">Vui lòng nhập địa chỉ.</div>
+                    </div>
+
+                    <div class="form-row">
+                        <label for="deliveryDate">Ngày giao dự kiến</label>
+                        <input id="deliveryDate" class="input" type="date" />
+                    </div>
+                    <div class="form-row">
+                        <label for="timeSlot">Khung giờ giao</label>
+                        <select id="timeSlot" class="select">
+                            <option value="">Bất kỳ</option>
+                            <option>07:30–10:30</option>
+                            <option>10:30–13:30</option>
+                            <option>13:30–16:30</option>
+                        </select>
+                    </div>
+
+                    <div class="form-row full">
+                        <label for="note">Ghi chú cho đơn hàng</label>
+                        <textarea id="note" class="textarea" placeholder="Ví dụ: giao xe cẩu, liên hệ trước 30 phút..."></textarea>
+                    </div>
+
+                    <div class="form-row full">
+                        <label class="check"><input type="checkbox" id="needVat" /> Xuất hóa đơn VAT</label>
+                    </div>
+
+                    <div id="vatFields" class="form-grid full hidden" style="grid-template-columns:1fr 1fr;gap:12px">
+                        <div class="form-row">
+                            <label for="companyName">Tên công ty *</label>
+                            <input id="companyName" class="input" placeholder="VD: CÔNG TY TNHH ABC" />
+                            <div class="error hidden" data-err="companyName">Nhập tên công ty.</div>
+                        </div>
+                        <div class="form-row">
+                            <label for="taxCode">Mã số thuế *</label>
+                            <input id="taxCode" class="input" placeholder="VD: 0312345678" />
+                            <div class="error hidden" data-err="taxCode">Nhập mã số thuế hợp lệ.</div>
+                        </div>
+                        <div class="form-row full">
+                            <label for="companyAddr">Địa chỉ công ty *</label>
+                            <input id="companyAddr" class="input" placeholder="Địa chỉ xuất hóa đơn" />
+                            <div class="error hidden" data-err="companyAddr">Nhập địa chỉ công ty.</div>
+                        </div>
+                    </div>
+
+                    <div class="form-row full">
+                        <label class="check">
+                            <input type="checkbox" id="agree" />
+                            Tôi đồng ý với <a href="#" style="color:var(--blue-700);font-weight:700">Điều khoản</a> & <a href="#" style="color:var(--blue-700);font-weight:700">Chính sách</a>.
+                        </label>
+                        <div class="error hidden" data-err="agree">Bạn cần đồng ý điều khoản để tiếp tục.</div>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- TỔNG TIỀN Ở CUỐI TRANG -->
+    <section class="bill card" aria-label="Tổng tiền & đặt hàng">
+        <div class="inner">
+            <h3>Tổng kết đơn hàng</h3>
+
+            <form class="actions" onsubmit="return false;" style="margin-top:4px">
+                <input type="text" id="voucher" class="input" style="max-width:260px" placeholder="Mã ưu đãi (nếu có)" aria-label="Mã ưu đãi">
+                <button class="primary-btn" id="applyVoucher" type="button">Áp dụng</button>
+            </form>
+
+            <dl class="totals">
+                <div class="row"><dt>Tạm tính</dt><dd id="tSubtotal">—</dd></div>
+                <div class="row"><dt>VAT (10%)</dt><dd id="tVat">—</dd></div>
+                <div class="row"><dt>Phí vận chuyển</dt><dd id="tShip">Tính khi thanh toán</dd></div>
+                <div class="row grand"><dt>TỔNG CỘNG</dt><dd id="tGrand">—</dd></div>
+            </dl>
+
+            <div class="actions">
+                <a class="icon-btn" asp-controller="Home" asp-action="Index" title="Tiếp tục mua hàng">⬅</a>
+                <button class="primary-btn" id="checkoutBtn" type="button">Đặt hàng</button>
+            </div>
+            <div class="note">* Tổng tiền hiển thị chưa bao gồm phí vận chuyển (sẽ báo ở bước xác nhận).</div>
+        </div>
+    </section>
+</main>
+
+@section Scripts {
+    <script src="~/js/cart.js" asp-append-version="true"></script>
+}

@@ -1,0 +1,94 @@
+﻿@{
+    ViewData["Title"] = "Sản phẩm";
+    // Nếu bạn đã có Model từ Controller: Model = IEnumerable<ProductVm>
+    // Ở đây demo client-side → có thể truyền JSON từ server vào thẻ <script id="products-data"> bên dưới.
+}
+
+@section Styles {
+    <link rel="stylesheet" href="~/css/products.css" asp-append-version="true" />
+}
+
+<div class="container">
+    <h2 class="title">Tất cả sản phẩm</h2>
+    <div class="sub">Tìm kiếm • Lọc theo danh mục, thương hiệu, khoảng giá • Sắp xếp</div>
+
+    <div class="layout" id="app">
+        <!-- SIDEBAR -->
+        <aside class="side">
+            <div class="block">
+                <h3>Danh mục</h3>
+                <nav class="cats" id="catList"></nav>
+            </div>
+
+            <div class="block">
+                <h3>Tìm kiếm</h3>
+                <div class="searchbox">
+                    <input id="q" type="search" placeholder="Tên / thương hiệu / SKU…">
+                    <button class="btn" id="btnSearch">Tìm</button>
+                </div>
+            </div>
+
+            <div class="block">
+                <h3>Khoảng giá (VND)</h3>
+                <div class="inputs">
+                    <input id="minPrice" type="number" min="0" step="1000" placeholder="Từ">
+                    <span>—</span>
+                    <input id="maxPrice" type="number" min="0" step="1000" placeholder="Đến">
+                </div>
+                <div class="inputs">
+                    <button class="btn" id="btnPrice">Lọc</button>
+                    <button class="btn" id="btnResetPrice">Xóa</button>
+                </div>
+                <div class="chips">
+                    <button class="chip" data-min="0" data-max="100000">≤ 100K</button>
+                    <button class="chip" data-min="100000" data-max="300000">100–300K</button>
+                    <button class="chip" data-min="300000" data-max="1000000">300K–1M</button>
+                    <button class="chip" data-min="1000000" data-max="">≥ 1M</button>
+                </div>
+            </div>
+
+            <div class="block">
+                <h3>Thương hiệu</h3>
+                <div class="checks" id="brandList"></div>
+            </div>
+        </aside>
+
+        <!-- CONTENT -->
+        <section>
+            <div class="toolbar">
+                <div class="stats" id="stats"></div>
+                <div>
+                    <select id="sort" class="sort" title="Sắp xếp">
+                        <option value="featured">Nổi bật</option>
+                        <option value="priceAsc">Giá thấp → cao</option>
+                        <option value="priceDesc">Giá cao → thấp</option>
+                        <option value="nameAsc">Tên A → Z</option>
+                        <option value="nameDesc">Tên Z → A</option>
+                    </select>
+                    <button id="btnResetAll" class="btn">Xóa tất cả lọc</button>
+                </div>
+            </div>
+
+            <div id="grid" class="grid"></div>
+            <div id="empty" class="empty" hidden>
+                🔍 Không có sản phẩm phù hợp. Thử đổi từ khóa hoặc nới khoảng giá.
+            </div>
+
+            <nav class="paging" aria-label="Phân trang">
+                <button id="prev" class="btn" disabled>← Trước</button>
+                <span id="pageInfo" class="page-info"></span>
+                <button id="next" class="btn">Tiếp →</button>
+                <select id="pageSize" title="Số SP/trang">
+                    <option>12</option>
+                    <option selected>16</option>
+                    <option>24</option>
+                    <option>32</option>
+                </select>
+            </nav>
+        </section>
+    </div>
+</div>
+
+@section Scripts {
+    <script src="~/js/products.js" asp-append-version="true"></script>
+}
